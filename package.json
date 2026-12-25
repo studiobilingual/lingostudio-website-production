@@ -1,0 +1,7 @@
+{
+  "name": "lingostudio-website-production",
+  "private": true,
+  "devDependencies": {
+    "wrangler": "4.176.2"
+  }
+}
