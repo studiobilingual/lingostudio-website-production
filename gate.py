@@ -21,6 +21,7 @@ PUBLISH = re.compile(r'''
   | fonts/[\w-]+\.woff2 | (fonts|js)/LICENSE-[\w-]+\.txt
   | images/[\w-]+\.(png|webp|jpg|svg)
   | [\w-]+\.(png|ico) | (favicon[\w-]*|android-chrome-[\w-]+|apple-touch-icon)\.(?P<ext>png|ico)\.(?P=ext)
+  | audio/letters/[\w-]+\.mp3
   | (lernen/)?(robots\.txt|sitemap\.xml) | site\.webmanifest
   | _redirects | _headers
   | functions/api/[\w-]+\.js''', re.X | re.A)
